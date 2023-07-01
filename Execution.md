@@ -23,7 +23,9 @@ John wants the flexibility of working on his local machine but needs the computa
 In this mode, developers can access the MDC by signing in with their account and deploying it on a cloud-based virtual machine (VM). The MDC interface presented to the user is an instance of Visual Studio Code (VSCode) pre-configured with all the necessary software and tools for deploying tutorials or custom code. The remote execution means that when compiling and creating proofs, the MDC utilizes the resources available on the remote cloud VM.
 
 For convenience, you can an already deployed Gitpod instance to start coding right away.
-[![Open in Gitpod](https://github.com/rhvall/MinaDevContainer/blob/Release/Images/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/rhvall/MinaDevContainer)
+[![Open in Gitpod](https://raw.githubusercontent.com/rhvall/MinaDevContainer/Release/Images/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/rhvall/MinaDevContainer)
+
+An extended document that explains how to run MDC, is explaned [here](https://github.com/rhvall/MinaDevContainer/wiki/CloudExcution)
 
 ### Example
 Sarah is a developer who prefers a cloud-based development environment. She signs in to the Gitpod platform, selects the remote development configuration, and presses play. A cloud VM is provisioned for her, and she can immediately start coding and running Mina applications using the integrated VSCode interface. The heavy lifting, such as compiling and generating proofs, is performed on the remote cloud VM, ensuring efficient resource utilization.

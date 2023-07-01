@@ -6,3 +6,4 @@ Here is the list of actions related to MDC:
 - [Container's Installed Software](https://github.com/rhvall/MinaDevContainer/wiki/Software)
 - [Container compilation](https://github.com/rhvall/MinaDevContainer/wiki/Compilation) 
 - [Container's Examples execution](https://github.com/rhvall/MinaDevContainer/wiki/Execution)
+- [MDC on the cloud](https://github.com/rhvall/MinaDevContainer/wiki/CloudExecution)
